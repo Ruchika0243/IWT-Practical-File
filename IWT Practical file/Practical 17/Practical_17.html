@@ -1,0 +1,109 @@
+<!DOCTYPE html> 
+<html> 
+<head> 
+    <title>College Website Animation</title> 
+ 
+    <style> 
+        body { 
+            font-family: Arial; 
+            background-color: pink; 
+            text-align: center; 
+            margin: 0; 
+        } 
+ 
+        h1 { 
+            color: navy; 
+            animation: move 2s infinite alternate; 
+        } 
+ 
+        /* Keyframe Animation */ 
+        @keyframes move { 
+            from { 
+                transform: translateY(0); 
+            } 
+            to { 
+                transform: translateY(15px); 
+            } 
+        } 
+ 
+        .container { 
+            display: flex; 
+            justify-content: center; 
+            flex-wrap: wrap; 
+            gap: 20px; 
+            padding: 20px; 
+        } 
+ 
+        .card { 
+            background-color: white; 
+
+width: 200px; 
+            padding: 20px; 
+            border-radius: 10px; 
+            transition: transform 0.5s; 
+        } 
+ 
+        /* Transform and Transition */ 
+        .card:hover { 
+            transform: scale(1.1); 
+        } 
+ 
+        button { 
+            background-color: navy; 
+            color: white; 
+            padding: 10px 20px; 
+            border: none; 
+            transition: background-color 0.5s; 
+        } 
+ 
+        button:hover { 
+            background-color: red; 
+            transform: rotate(5deg); 
+        } 
+ 
+        img { 
+            width: 100px; 
+            height: 100px; 
+            transition: transform 0.5s; 
+        } 
+ 
+        img:hover { 
+            transform: rotate(360deg); 
+        } 
+ 
+    </style> 
+</head> 
+ 
+<body> 
+ 
+    <h1>Welcome to ABC College</h1> 
+ 
+    <p>Explore our courses and facilities.</p> 
+ 
+    <div class="container"> 
+ 
+        <div class="card"> 
+
+<img src="college.jpg" alt="College 
+building"> 
+            <h2>Our College</h2> 
+            <p>Learn and grow with us.</p> 
+            <button>Explore</button> 
+        </div> 
+ 
+        <div class="card"> 
+            <h2>Our Courses</h2> 
+            <p>Computer Science and Engineering.</p> 
+            <button>View Courses</button> 
+        </div> 
+ 
+        <div class="card"> 
+            <h2>Admissions</h2> 
+            <p>Admissions are open for students.</p> 
+            <button>Apply Now</button> 
+        </div> 
+ 
+    </div> 
+ 
+</body> 
+</html>

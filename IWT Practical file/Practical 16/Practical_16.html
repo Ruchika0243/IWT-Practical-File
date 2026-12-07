@@ -1,0 +1,77 @@
+<!DOCTYPE html> 
+<html> 
+<head> 
+    <title>College Notice Board</title> 
+ 
+    <style> 
+        body { 
+            font-family: Arial; 
+            background-color: lightblue; 
+            text-align: center; 
+        } 
+ 
+        h1 { 
+            color: navy; 
+        } 
+ 
+        /* Pseudo-class */ 
+        a:hover { 
+            color: red; 
+        } 
+ 
+        /* Pseudo-class */ 
+        li:first-child { 
+            color: blue; 
+        } 
+ 
+        .notice { 
+            background-color: white; 
+            padding: 20px; 
+            margin: 20px; 
+            border: 2px solid navy; 
+        } 
+ 
+        /* Pseudo-element */ 
+        h2::before { 
+            content: "★ "; 
+            color: orange; 
+        } 
+
+/* Pseudo-element */ 
+        h2::after { 
+            content: " ★"; 
+            color: orange; 
+        } 
+ 
+        p::first-letter { 
+            color: red; 
+            font-size: 25px; 
+        } 
+ 
+    </style> 
+</head> 
+ 
+<body> 
+ 
+    <h1>ABC College Notice Board</h1> 
+ 
+    <p>Welcome to the official college notice board.</p> 
+ 
+    <div class="notice"> 
+ 
+        <h2>Latest Notices</h2> 
+ 
+        <ul> 
+            <li>Examinations will begin soon.</li> 
+            <li>Submit your assignments on time.</li> 
+            <li>Annual college fest is coming soon.</li> 
+        </ul> 
+ 
+        <h2>Useful Links</h2> 
+ 
+        <a href="https://www.google.com">Visit Google</a> 
+ 
+    </div> 
+ 
+</body> 
+</html>

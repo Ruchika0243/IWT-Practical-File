@@ -1,0 +1,26 @@
+body{
+    font-family: Arial, sans-serif;
+}
+
+h1{
+    color:#0d6efd;
+}
+
+.card{
+    margin-top:20px;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:scale(1.05);
+}
+
+footer{
+    margin-top:50px;
+}
+
+@media(max-width:768px){
+    h1{
+        font-size:28px;
+    }
+}

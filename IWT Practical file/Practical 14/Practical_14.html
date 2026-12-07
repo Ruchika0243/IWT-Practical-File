@@ -1,0 +1,87 @@
+<!DOCTYPE html> 
+<html> 
+<head> 
+    <title>Food Menu</title> 
+ 
+    <style> 
+        body { 
+            font-family: Arial; 
+            background-color: lightyellow; 
+            margin: 0; 
+        } 
+ 
+        h1 { 
+            text-align: center; 
+            color: darkred; 
+        } 
+ 
+        .container { 
+            display: flex; 
+            flex-direction: row; 
+            flex-wrap: wrap; 
+            justify-content: center; 
+            align-items: center; 
+            gap: 20px; 
+            padding: 20px; 
+        } 
+ 
+        .card { 
+            background-color: white; 
+            width: 200px; 
+            padding: 15px; 
+            border: 2px solid darkred; 
+            text-align: center; 
+            border-radius: 10px; 
+            flex: 1 1 200px; 
+            max-width: 250px; 
+        } 
+ 
+        .card h2 { 
+            color: darkred; 
+
+} 
+ 
+        .card button { 
+            background-color: darkred; 
+            color: white; 
+            padding: 10px; 
+            border: none; 
+        } 
+    </style> 
+</head> 
+ 
+<body> 
+ 
+    <h1>Our Food Menu</h1> 
+ 
+    <div class="container"> 
+ 
+        <div class="card"> 
+            <h2>Pizza</h2> 
+            <p>Cheese Pizza</p> 
+            <p>Price: Rs. 200</p> 
+            <button>Order Now</button> 
+        </div> 
+ 
+        <div class="card"> 
+            <h2>Burger</h2> 
+            <p>Veg Burger</p> 
+            <p>Price: Rs. 100</p> 
+            <button>Order Now</button> 
+        </div> 
+ 
+        <div class="card"> 
+            <h2>Pasta</h2> 
+            <p>White Sauce Pasta</p> 
+            <p>Price: Rs. 150</p> 
+            <button>Order Now</button> 
+        </div> 
+ <div class="card"> 
+            <h2>Sandwich</h2> 
+            <p>Grilled Sandwich</p> 
+            <p>Price: Rs. 80</p> 
+            <button>Order Now</button> 
+        </div> 
+ </div> 
+</body> 
+</html>
